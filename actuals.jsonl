@@ -30,3 +30,4 @@
 {"date": "2026-11-26", "close": 4711.21, "chg": 0.29, "src": "naver/chart/day", "recorded_at": "2026-11-26T23:01:33.941277+00:00"}
 {"date": "2026-11-27", "close": 4915.68, "chg": 4.34, "src": "naver/chart/day", "recorded_at": "2026-11-29T23:01:10.697616+00:00"}
 {"date": "2026-11-30", "close": 5221.17, "chg": 6.21, "src": "naver/chart/day", "recorded_at": "2026-11-30T23:02:02.501825+00:00"}
+{"date": "2026-12-01", "close": 5284.58, "chg": 1.21, "src": "naver/chart/day", "recorded_at": "2026-12-01T23:02:11.423275+00:00"}
